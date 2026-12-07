@@ -12,10 +12,10 @@ export const metadata: Metadata = {
 /**
  * About Us page.
  *
- * This page tells the story of how Eden's Pharm came to be: Brandon's letter
- * on where the idea and the name came from, then Joe's story of the home
- * experiment with electrolytes that grew into a full line of products rooted
- * in ancestral wisdom. The content is drawn from the original static site
+ * This page tells the story of how Eden's Pharm came to be, in letters from
+ * its two founders: Joe's story of the home experiment with electrolytes that
+ * grew into a full line of products rooted in ancestral wisdom, then Brandon's
+ * on where the idea and the name came from. The content is drawn from the original static site
  * and has been structured with semantic HTML and Tailwind CSS for
  * accessibility and clarity. Only approved images are used.
  */
@@ -38,52 +38,9 @@ export default function AboutUsPage() {
           </h1>
         </div>
       </section>
-      {/* Letter from the founder */}
-      <Reveal as="section" className="mx-auto max-w-3xl space-y-5 rounded-xl border border-highlight/70 p-6 md:p-10">
-        <p className="text-sm uppercase tracking-[0.3em] text-sand/70">A Letter from Our Founder</p>
-        <h2 className="text-3xl font-bold font-cursive text-accent">Where It Began</h2>
-        <p className="leading-relaxed">
-          In 2021 my brother Bryce finally came to me, after I had discussed years earlier bringing
-          a tremendous idea to life. He told me he finally was ready to get involved in this space.
-          After discussing together a few structured products, he asked me what we should call
-          them. After about 30 seconds I said ‘Elation’. He responded, ‘Oh man. That’s good.’ We
-          both agreed that we should expand into any and all things that help people.
-        </p>
-        <p className="leading-relaxed">
-          Bryce died March 29th, 2022, at the young age of 30. We were never able to pursue this
-          together.
-        </p>
-        <p className="leading-relaxed">
-          About six months later, I discussed the opportunity with my friend Andrew, all while
-          moving forward with what Bryce and I were trying to pursue.
-        </p>
-        <p className="leading-relaxed">
-          One day, while heading up into Briarcliff in Kansas City, Missouri, to check out some
-          all‑natural products, Andrew asked me what the company would be called. Again it hit me
-          immediately. I said ‘Edens Farm.’ He said to me… ‘Buddy, you shouldn’t do that, you may
-          end up in hell.’ I thought that was funny.
-        </p>
-        <p className="leading-relaxed">
-          Over the next few months, I began to talk with Joe, a good friend and now business
-          partner. He has always been very ambitious, and I really loved that about him. We spoke
-          for almost a year and a half about the direction of the newfound company. He ended up
-          wanting to change the company name to Eden’s Pharm, which in my mind would be considered
-          Eden’s pharmacy! (Especially because Edens Farm was taken online and was being sold for, I
-          think, $5,000.) I thought it was perfect!
-        </p>
-        <p className="leading-relaxed">
-          After a long time of discussion, figuring out the entire company’s direction, we decided
-          the original idea was the best solution:
-        </p>
-        <ul className="space-y-2 border-l-2 border-accent/60 pl-4 italic">
-          <li>All‑natural products for people who are like‑minded in health.</li>
-          <li>Raw, natural ingredients from the earth.</li>
-          <li>And a solid direction we all need to be headed in to begin with.</li>
-        </ul>
-        <p className="font-semibold">— Brandon Wilkerson, Founder, Co‑CEO &amp; COO, Eden’s Pharm</p>
-      </Reveal>
-      {/* Origin story */}
-      <section className="space-y-6">
+      {/* Joe's letter */}
+      <Reveal as="section" className="mx-auto max-w-3xl space-y-6 rounded-xl border border-highlight/70 p-6 md:p-10">
+        <p className="text-sm uppercase tracking-[0.3em] text-sand/70">A Letter from Our Founders</p>
         <h2 className="text-3xl font-bold font-cursive text-accent">
           A Return to the Garden. A Leap Forward in Wellness.
         </h2>
@@ -141,8 +98,52 @@ export default function AboutUsPage() {
           I never set out to build a wellness company. But now that we have,
           we’re going to do it the right way.
         </p>
-        <p className="font-semibold">— Joseph Schwiebert, CEO &amp; Chief Formulator, Eden’s Pharm</p>
-      </section>
+        <p className="font-semibold">— Joseph Schwiebert, Founder, Co‑CEO &amp; Chief Formulator, Eden’s Pharm</p>
+      </Reveal>
+      {/* Brandon's letter */}
+      <Reveal as="section" className="mx-auto max-w-3xl space-y-5 rounded-xl border border-highlight/70 p-6 md:p-10">
+        <p className="text-sm uppercase tracking-[0.3em] text-sand/70">A Letter from Our Founders</p>
+        <h2 className="text-3xl font-bold font-cursive text-accent">Where It Began</h2>
+        <p className="leading-relaxed">
+          In 2021 my brother Bryce finally came to me, after I had discussed years earlier bringing
+          a tremendous idea to life. He told me he finally was ready to get involved in this space.
+          After discussing together a few structured products, he asked me what we should call
+          them. After about 30 seconds I said ‘Elation’. He responded, ‘Oh man. That’s good.’ We
+          both agreed that we should expand into any and all things that help people.
+        </p>
+        <p className="leading-relaxed">
+          Bryce died March 29th, 2022, at the young age of 30. We were never able to pursue this
+          together.
+        </p>
+        <p className="leading-relaxed">
+          About six months later, I discussed the opportunity with my friend Andrew, all while
+          moving forward with what Bryce and I were trying to pursue.
+        </p>
+        <p className="leading-relaxed">
+          One day, while heading up into Briarcliff in Kansas City, Missouri, to check out some
+          all‑natural products, Andrew asked me what the company would be called. Again it hit me
+          immediately. I said ‘Edens Farm.’ He said to me… ‘Buddy, you shouldn’t do that, you may
+          end up in hell.’ I thought that was funny.
+        </p>
+        <p className="leading-relaxed">
+          Over the next few months, I began to talk with Joe, a good friend and now business
+          partner. He has always been very ambitious, and I really loved that about him. We spoke
+          for almost a year and a half about the direction of the newfound company. He ended up
+          wanting to change the company name to Eden’s Pharm, which in my mind would be considered
+          Eden’s pharmacy! (Especially because Edens Farm was taken online and was being sold for, I
+          think, $5,000.) I thought it was perfect!
+        </p>
+        <p className="leading-relaxed">
+          After a long time of discussion, figuring out the entire company’s direction, we decided
+          the original idea was the best solution:
+        </p>
+        <ul className="space-y-2 border-l-2 border-accent/60 pl-4 italic">
+          <li>All‑natural products for people who are like‑minded in health.</li>
+          <li>Raw, natural ingredients from the earth.</li>
+          <li>And a solid direction we all need to be headed in to begin with.</li>
+        </ul>
+        <p className="font-semibold">— Brandon Wilkerson, Founder, Co‑CEO &amp; COO, Eden’s Pharm</p>
+      </Reveal>
       {/* Nature meets design */}
       <section className="space-y-6">
         <h3 className="text-2xl font-semibold">Where Nature Meets Design</h3>
